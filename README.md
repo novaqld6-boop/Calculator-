@@ -68,3 +68,7 @@ Developed as a personal software engineering project.
 ## Preview
 
 ![Calculator Preview](screenshot.png)
+
+## Live Demo
+
+[Try the Calculator](https://novaqld6-boop.github.io/Calculator-/)
