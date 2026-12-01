@@ -6,7 +6,6 @@ let operator = null;
 let calculationFinished = false;
 let waitingForNumber = false;
 
-console.log(buttons.length);
 
 function calculate (a, b, op) {
     if (op === '+') {
