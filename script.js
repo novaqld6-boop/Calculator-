@@ -19,14 +19,23 @@ buttons.forEach(button => {
             firstNumber = null;
             operator = null;
             display.value = '0';
+
         } else if (value === '.') {
             if (!display.value.includes('.')) {
                 display.value += ".";
             }
+
+        } else if (value === '%') {
+            display.value = Number(display.value)/100;
+        
+        } else if (value === '+/-') {
+             display.value = Number(display.value) * -1;
+
         } else if (value === '+' || value === '-' || value === '*' || value === '/') {
             firstNumber = Number(display.value);
             operator = value;
             display.value = '0';
+
         } else if (value === '=') {
             if (operator !== null && firstNumber !== null) {
                 let secondNumber = Number(display.value);
@@ -43,7 +52,7 @@ buttons.forEach(button => {
                 else if (operator === '/') {
                     result = firstNumber / secondNumber;
                 }
-
+                
                 display.value = result;
                 firstNumber = null;
                 operator = null;
